@@ -1,0 +1,9 @@
+business_id,business_name,business_type,location,employees,operation_type,primary_waste_type,operating_hours_per_day,site_area_sqm,received_waste_tons
+1,Greenfield Residential Construction,Construction,Al Mushrif,75,Temporary,Construction,14,2500,8.2
+2,Al Mina Gourmet Kitchen,Restaurant,Al Mina,25,Permanent,Organic,16,300,5
+3,Masdar Tech Offices,Office,Masdar City,18,Permanent,General,8,400,1.4
+4,Mussafah Industrial Manufacturing,Industrial,Mussafah Industrial Area,200,Permanent,Hazardous,24,5000,15
+5,Quick Build Housing Renovations,Construction,Khalifa City,45,Temporary,Construction,12,1800,7.1
+6,Central Abu Dhabi Corner Cafe,Restaurant,Al Markaziya,15,Permanent,Organic,14,200,
+7,Small Business Office Suites,Office,Baniyas,20,Permanent,General,8,450,
+8,ICAD Chemical Processing Plant,Industrial,ICAD Abu Dhabi,150,Permanent,Hazardous,20,6000,21

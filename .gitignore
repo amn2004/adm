@@ -1,0 +1,12 @@
+# Node.js / Next.js
+node_modules/
+.next/
+.env
+
+# Python / FastAPI
+__pycache__/
+venv/
+*.pyc
+
+# OS / Misc
+.DS_Store
